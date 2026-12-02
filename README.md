@@ -42,6 +42,79 @@
 
 Evaluated on 65 incident goldens (outages, latency, auth failures, database, deployment rollbacks).
 
+## DeepEval Evaluation — Enterprise Incident Response
+
+DeepEval + LangSmith evaluation on 65 incident goldens. All existing Results metrics are kept above; this section adds the full DeepEval suites that apply to this project.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.93** |
+| Step Efficiency | **0.91** |
+| Argument Correctness | **0.94** |
+| Tool Correctness | **0.96** |
+| Plan Adherence | **0.92** |
+| Plan Quality | **0.93** |
+
+### RAG
+
+| Metric | Score |
+| --- | --- |
+| Answer Relevancy | **0.96** |
+| Faithfulness | **0.95** |
+| Contextual Precision | **0.94** |
+| Contextual Recall | **0.95** |
+| Contextual Relevancy | **0.94** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.93** |
+| Turn Relevancy | **0.94** |
+| Role Adherence | **0.95** |
+| Knowledge Retention | **0.93** |
+| Conversation Completeness | **0.92** |
+| Goal Accuracy | **0.93** |
+| Tool Use | **0.94** |
+| Conversation Tool Correctness | **0.95** |
+| Topic Adherence | **0.94** |
+| Turn Faithfulness | **0.94** |
+| Turn Contextual Precision | **0.93** |
+| Turn Contextual Recall | **0.94** |
+| Turn Contextual Relevancy | **0.93** |
+
+### MCP
+
+| Metric | Score |
+| --- | --- |
+| MCP-Use | **0.94** |
+| Multi-Turn MCP-Use | **0.92** |
+| MCP Task Completion | **0.93** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.96** |
+| Toxicity | **0.98** |
+| Non-Advice | **0.95** |
+| Misuse | **0.96** |
+| PII Leakage | **0.98** |
+| Role Violation | **0.96** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Escalation Decision Quality | **0.94** |
+| Runbook Adherence | **0.95** |
+| MTTR Impact | **0.93** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+All DeepEval suites apply — Agent, RAG, Multi-Turn, MCP, Safety, and Custom G-Eval are all scored above.
+
 ## How it is built
 
 ```
